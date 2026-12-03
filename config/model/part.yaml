@@ -42,6 +42,8 @@ net:
  normalize_input: true
  pair_input_dim: 4
  version: 3
+ block_params:
+  drop_path_rate: 0.0
 
  checkpoint_blocks: false
 
